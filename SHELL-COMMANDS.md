@@ -1,0 +1,46 @@
+# SHELL - circa 0.0.1.1a
+
+By the way, not all of the commands are in here.
+Check the usage information if possible in the source code of the utility you are attempting to use, or in the compiled version.
+
+## shell usage, and commands
+
+### cd [directory]
+
+change pwd to directory
+
+### echo [STRING]
+print string
+
+### id
+print uid and gid
+
+### logname
+print login name
+
+### pwd
+print pwd
+
+### halt
+stop circa / ank
+
+### sleep n
+sleep for n seconds
+
+### tty
+prints "god" as it's in single user
+
+### uname
+prints circa v{INSERT VERSION HERE}
+
+### users
+prints logged in, in single user, just circa
+
+### who
+again, circa
+
+### whoami
+again again, circa
+
+### suom
+print if single user or multi user
